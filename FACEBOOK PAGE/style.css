@@ -1,0 +1,70 @@
+h1 {
+    color: rgb(24,119,242);
+    font-family: Calibri;
+    text-align: center;
+    font-size: 52px;
+    font-weight: bolder;
+}
+
+body {
+    background-color: rgba(196, 230, 245, 0.301);
+}
+.text {
+    width: 400px;
+    height: 45px;
+    border-radius: 7px;
+    border: 2px solid lightgray;
+    font-size: 19px;
+}
+.password {
+    width: 400px;
+    height: 45px;
+    border-radius: 7px;
+    border: 2px solid lightgray;
+    font-size: 19px;
+}
+.submit {
+    background-color:  rgb(24,119,242);
+    width: 400px;
+    height: 45px;
+    border: 2px solid rgb(24,119,242) ;
+    border-radius: 7px;
+    color: white;
+    font-size: 20px;
+    font-weight: bold;
+}
+span {
+    display: flex;
+    flex-direction: column;
+    background-color: white;
+    border: 0px solid;
+    text-align: center;
+    height: 320px;
+    margin-left: 450px;
+     margin-right: 450px;
+     border-radius: 5px;
+     padding-top: 20px;
+     box-shadow: 20px black;
+}
+p {
+    font-size: 25px;
+    font-family: calibri;
+    font-weight: lighter;
+    margin-top: 1px;
+}
+a {
+    font-weight: lighter;
+    text-decoration: none;
+    font-family: calibri;
+    font-size: 18px;
+}
+form {
+    margin-top: 20px;
+}
+.footer {
+   background-color: white;
+   position: fixed;
+   bottom: 0px;
+   height: 200px;
+   width: 200px;
+}
